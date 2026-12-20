@@ -6,6 +6,14 @@
 ## [Halloy](https://halloy.chat/)
 
 ``` config.toml
+[servers.bashfail]
+nickname = "ygg"
+server = "ygg.bash.fail"
+port = 6697
+use_tls = true
+dangerously_accept_invalid_certs = false
+channels = []
+
 [servers.benisnet]
 nickname = "ygg"
 server = "203:b00a:1684:860d:880f:ea9c:92dc:fabb"
